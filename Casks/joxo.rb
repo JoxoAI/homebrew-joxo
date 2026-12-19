@@ -4,9 +4,9 @@
 cask "joxo" do
   arch arm: "aarch64", intel: "x64"
 
-  version "1.0.28"
-  sha256 arm:   "1035b076f4512ff7fc012f1cd69a352c870671d9083de1a0af1bb3f142a1047f",
-         intel: "59b477d3a01ee343e37837401be763d6eb0528c20c243d41610c1d22ac04a5b8"
+  version "1.0.29"
+  sha256 arm:   "c2583e530ce7fd4419d77763752d9d3c6c26b1a9623558346fd25547dc30304d",
+         intel: "b533e3d48fcc41e530a99b0207f42038a467084b2f43914ee90a3a3a03ac78c8"
 
   url "https://github.com/JoxoAI/joxo/releases/download/desktop-v#{version}/Joxo_#{version}_#{arch}.dmg"
   name "Joxo"
